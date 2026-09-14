@@ -1,0 +1,31 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- 虚拟环境 ----
+.venv/
+venv/
+env/
+
+# ---- IDE / 编辑器 ----
+.idea/
+.vscode/
+.DS_Store
+.codex/
+.trae/
+.lingma/
+
+# ---- 本地运行时 / 密钥 ----
+.env
+.env.*
+*.log
+*.pid
+tmp/
+cache/
+outputs/
+artifacts/
+test_reports/

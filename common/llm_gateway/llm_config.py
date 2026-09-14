@@ -1,0 +1,42 @@
+from typing import Any, Dict, List, Optional, Callable
+
+CONCURRENCY_LIMITS_OPENAI: Dict[str, int] = {
+    "my-openai-model-gpt4o-mini":  50,
+    "my-openai-model-gpt-4.1":     50,
+    "my-openai-model-o3":          50,
+    "my-openai-model-o4-mini":     50,
+    "my-openai-model-gpt-5-mini":  50,
+    "my-openai-model-gpt-5":       50,
+    "my-openai-model-gpt-5-nano":  50,
+    "my-openai-model-gpt-5.1":     50,
+    "my-openai-model-gpt-5.1-chat": 50,
+    "my-openai-model-gpt-5.1-codex": 50,
+    "my-openai-model-gpt-5.2":     50,
+    "my-openai-model-gpt-5.3-chat": 50,
+    "my-openai-model-gpt-5.4":     50,
+    "my-openai-model-gpt-5.5":     50,
+    "my-openai-model-gpt-5.4-pro": 50,
+    "my-openai-model-gpt-5.4-mini": 50,
+    "my-openai-model-gpt-5.6-luna": 50,
+}
+
+CONCURRENCY_LIMITS_DS: Dict[str, int] = {
+    "DeepSeek-R1": 70,
+    "DeepSeek-V3": 50,
+    "deepseek-v4-pro": 50,
+    "deepseek-v4-flash": 20,
+    "Doubao-seed-1.8": 10,
+    "Doubao-seed-1.6-lite": 10,
+    "qwen3-4b-instruct-2507": 20,
+    "glm-5": 20,
+    "glm-5.1": 20,
+    "glm-5.2": 20,
+    "glm-5.2-fast-preview": 20,
+    "kimi-k2.5": 20,
+    "kimi-k2.6": 20,
+    "qwen3-max": 20,
+    "qwen3.7-max": 20,
+    "qwen3.7-plus": 20,
+    "qwen3.5-plus": 20,
+    "REM-Intent-3B": 5,
+}
